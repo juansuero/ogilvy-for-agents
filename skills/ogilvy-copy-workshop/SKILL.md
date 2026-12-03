@@ -1,6 +1,6 @@
 ---
 name: ogilvy-copy-workshop
-description: "Use for a specific headline, ad, landing section or commercial text; includes compare/revise modes. Not a whole-site audit by default; not a blog fact-research task or publication authorization."
+description: "Write, compare or revise homepage headlines, ads, landing-page sections and other marketing copy. Use website-audit for a full site review."
 ---
 
 # ogilvy-copy-workshop
@@ -15,8 +15,8 @@ Consider the relevant inputs: Text or writing brief; Audience and desired action
 
 1. Identify the single requested piece and goal.
 2. Check clarity, relevance, specificity and earned attention.
-3. Decide whether brand, audience signal, benefit or news belongs in the headline in this context.
-4. Use a fitting length and useful details, avoiding empty superlatives.
+3. Check what someone would learn from the headline alone. Lead with the most relevant supported benefit, useful information or genuine news. Include the brand when readers need it to connect the message to the product.
+4. Write to one reader in everyday language. Replace boasting and vague analogies with concrete details. For buying decisions, include the known price or terms when useful. Give technical buyers the detail they need to evaluate the offer.
 5. Draft or revise with explicit preserved strengths; make alternatives meaningfully different.
 6. Run a narrow claim and comprehension check; disclose placeholders.
 

@@ -16,7 +16,7 @@ The aim is practical judgment: understand the offer, ask what the audience needs
 
 | Skill | What it helps you do |
 | --- | --- |
-| `ogilvy-advisor` | Scope a broad communication decision and select the most useful workflow. |
+| `ogilvy-advisor` (Ask Ogilvy) | Find the right skill for a marketing decision or use it to do the work. |
 | `ogilvy-research-brief` | Organize what is known about the offer, audience and competing messages. |
 | `ogilvy-positioning` | Define a credible offer, audience and central promise. |
 | `ogilvy-brand-coherence` | Review whether messages, pricing and experience create a consistent brand image. |
@@ -106,17 +106,18 @@ These are manual **skill installations**, not a claim that this package is a nat
 
 ## Try it
 
-- “Review only this headline. Preserve the facts and do not invent results: [text].”
+- “Use `ogilvy-copy-workshop` to review only this headline. Preserve the facts: [text].”
+- “Use `ogilvy-visual-direction` to review this print advertorial. Suggest two layout changes: [description or image].”
 - “Review this proposal and identify claims that need evidence: [proposal].”
 - “We get many visits and few inquiries. Help me form hypotheses from these data: [data].”
 
-Use `ogilvy-advisor` for a broad question or select a specialist under `skills/` for a focused task. Each skill includes its own references and optional template.
+Start with **Ask Ogilvy** (`ogilvy-advisor`) when you are unsure where to begin. Ask “Which Ogilvy skill should I use to figure out why inquiries aren't turning into sales?” for a recommendation, or “Use Ask Ogilvy to help me diagnose why inquiries aren't turning into sales” to apply the selected workflow. For a focused task, you can invoke a specialist directly.
 
 ## Scope and status
 
 The references cover selected sections of all 20 chapters, not the complete book. Historical studies and results are not independently verified. A book principle does not establish a client's facts or predict campaign performance. A commercial website review is not an SEO, security, accessibility or performance certification. The plugin supplies no server, automatic data access or Alchemy integration.
 
-Version 0.2.2 is a beta. The 15 entries in `evals/regression-v0.2.jsonl` are prepared cases, not passing test results. Automatic routing and live installation remain unverified. The original 0.2.0 snapshot was exported from the private ChatGPT plugin; repository edits do not automatically synchronize with that plugin. The repository snapshot uses Juan Suero as author and chapter-and-section locators; the private ChatGPT release retains its existing Veltas author metadata and more specific locators. The internal package identifier remains `ogilvy-practice-lab` for continuity.
+Version 0.2.3 is a beta. Selected workflows and Ask Ogilvy were exercised using a local marketplace installation in Codex CLI on Windows. The repository includes prepared prompts in [`evals/`](evals/) for further checks. The public repository and the private ChatGPT plugin have separate releases. The internal package identifier remains `ogilvy-practice-lab`.
 
 ## Contents
 

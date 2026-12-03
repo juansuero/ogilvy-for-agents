@@ -13,9 +13,9 @@ Use the active project and requested mode. Do not assume Veltas or reuse another
 
 Consider the relevant inputs: Actual capabilities and constraints; Audience/decision; Demo material or planned scenario; Brand/format.
 
-1. Start from a recognizable problem rather than a tool list.
+1. Open on a recognizable problem or a result the audience cares about. In a short video, identify the product in the opening beat. Show it in use before explaining features.
 2. Select representative inputs and an honest scope.
-3. Show the mechanism and result that matter to the audience.
+3. Show the mechanism and the observed result under stated conditions. If there is no equivalent competitor run, use the split screen to show the input and the verified result. For a measured comparison, use the same task and conditions and disclose meaningful differences.
 4. Include necessary failure/exception handling where it affects the promise.
 5. Align on-screen wording, narration and brand attribution.
 6. End with the right decision/next step and a comprehension/evidence check.

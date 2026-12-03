@@ -14,7 +14,7 @@ Choose the single workflow that owns the requested decision. Add at most a secon
 - **ogilvy-copy-workshop**: Use for a specific headline, ad, landing section or commercial text; includes compare/revise modes. Not a whole-site audit by default; not a blog fact-research task or publication authorization.
 - **ogilvy-creative-concepts**: Use for campaign concepts, creative routes or reviewing whether a striking idea serves the product. Not a guarantee of virality or a claim to certify a thirty-year big idea.
 - **ogilvy-demo-script**: Use for a product/service demo plan, sales-video script or review of a demonstration. Not production/rendering, synthetic customer testimony, or proof that every real case will succeed.
-- **ogilvy-experiment-plan**: Use for planning or reviewing a communication test, deciding whether to keep a working asset or framing a measurement question. Not an automated A/B system, significance calculator 
+- **ogilvy-experiment-plan**: Use for planning or reviewing a communication test, deciding whether to keep a working asset or framing a measurement question. Not an automated A/B system or significance calculator.
 - **ogilvy-inquiry-analysis**: Use for evaluating leads/inquiries, channel comparisons or whether a communication is producing useful commercial outcomes. Not causal attribution certainty from observational data or a substitute for missing cost/sales information.
 - **ogilvy-knowledge-review**: Use for documenting a completed test, extracting reusable lessons or reviewing what to preserve/update from prior work. Not automatic cross-client memory sharing, storing data without authorization or a book-summary generator.
 - **ogilvy-positioning**: Use to define, compare or audit positioning, differentiation and a main promise. Not a name/logo generator, automatic superiority claim, or substitute for uncollected audience evidence.
@@ -32,8 +32,10 @@ Choose the single workflow that owns the requested decision. Add at most a secon
 - Comparing existing offerings and budgets → portfolio-focus; do not mistake it for one A/B test.
 - Choosing channels/objectives → acquisition-plan; writing a specific response-direct campaign → direct-response.
 - A specific pricing or discount decision → pricing-promotion; writing a client quote → commercial-proposal.
-- A/B test design → experiment-plan; observed post-campaign reporting → inquiry-analysis; long-term documented learning → knowledge-review.
-- Unsupported numerical guarantees → claim-evidence regardless of the final artifact; do not certify claims without evidence.
+- Designing a test, checking what people understood or deciding whether to replace a working ad → experiment-plan. Reviewing observed inquiry outcomes → inquiry-analysis. Documenting reusable lessons → knowledge-review.
+- Planning what a prospect should see in a demo → demo-script. Drafting a note for that prospect after the demo → client-communication. Designing an outreach sequence with a measurable response → direct-response.
+- Writing a headline or copy for one asset → copy-workshop. Exploring competing campaign ideas → creative-concepts. Reviewing imagery and reading order → visual-direction. Reviewing a website's offer and path to action → website-audit.
+- Verifying a claim as the main task → claim-evidence. When the main task is a different deliverable, keep its owning skill and add a claim check if needed. Do not certify claims without evidence.
 - Do not automatically use Veltas as the brand. Preserve client context and requested mode.
 - For creative choices, distinguish Ogilvy, Hopkins and Bernbach; never imply emotional originality and factual clarity must always be combined.
 - Treat chapters 17–20 selectively as insights and historical perspectives, not timeless laws.
